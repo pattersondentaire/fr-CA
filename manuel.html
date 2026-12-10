@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Consultez le document PDF de test.">
+    <title>PDF de test | Patterson Dentaire Québec</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .pdf-viewer {
+            width: 100%;
+            height: 78vh;
+            min-height: 520px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: white
+        }
+
+        .pdf-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin: 18px 0
+        }
+
+        .pdf-actions .btn {
+            background: var(--blue);
+            color: white
+        }
+    </style>
+</head>
+<body>
+<div class="top">Patterson Dentaire Québec · Solutions pour les professionnels dentaires</div>
+<header>
+    <div class="nav">
+        <a class="brand" href="index.html"><span class="mark">PD</span><span>Patterson Dentaire Québec<small>PRODUITS · ÉQUIPEMENTS · SOLUTIONS</small></span></a>
+        <nav>
+            <a href="index.html">Accueil</a><a href="promotions.html">Promotion en vedette</a><a
+                href="equipements.html">Équipements</a><a href="marchandises.html">Marchandises</a><a class="active"
+                                                                                                      href="manuel.html">PDF
+            de test</a>
+        </nav>
+    </div>
+</header>
+<section class="intro">
+    <div class="wrap"><span class="tag">DOCUMENT DE TEST</span>
+        <h1>Consulter le fichier PDF</h1>
+        <p>Voici le document ajouté pour le premier essai. Vous pourrez le remplacer plus tard en conservant le nom de
+            fichier <strong>manuel-test.pdf</strong>.</p></div>
+</section>
+<main class="wrap">
+    <div class="pdf-actions">
+        <a class="btn" href="assets/manuel-test.pdf" target="_blank" rel="noopener">Ouvrir le PDF dans un nouvel
+            onglet</a>
+        <a class="btn" href="assets/manuel-test.pdf" download>Télécharger le PDF</a>
+    </div>
+    <iframe class="pdf-viewer" src="assets/manuel-test.pdf" title="Lecteur du document PDF">
+        Votre navigateur ne peut pas afficher le PDF intégré. Utilisez le lien « Ouvrir le PDF » ci-dessus.
+    </iframe>
+</main>
+<footer>
+    <div class="foot">
+        <div><b>Patterson Dentaire Québec</b>
+            <p>Des solutions pour accompagner les professionnels dentaires.</p></div>
+        <div><b>Navigation</b>
+            <p><a href="index.html">Accueil</a> · <a href="promotions.html">Promotions</a> · <a href="equipements.html">Équipements</a>
+                · <a href="marchandises.html">Marchandises</a> · <a href="manuel.html">PDF de test</a></p>
+            <p>© 2026 Patterson Dentaire Québec</p></div>
+    </div>
+</footer>
+</body>
+</html>

@@ -462,3 +462,82 @@ footer a {
         height: 70vh;
     }
 }
+
+/* Logo Patterson et navigation directe sur toutes les pages */
+.nav {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+}
+
+.brand {
+    min-width: 0;
+    gap: 9px;
+}
+
+.brand-logo {
+    display: block;
+    width: 142px;
+    height: auto;
+    flex: 0 0 auto;
+}
+
+.brand-copy {
+    color: var(--navy);
+    font-size: .9rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.brand-copy small {
+    white-space: nowrap;
+    font-size: .58rem;
+    letter-spacing: .07em;
+}
+
+.nav nav {
+    justify-content: flex-end;
+    align-content: center;
+    gap: 3px;
+}
+
+.nav nav a {
+    white-space: nowrap;
+    padding: 6px 5px;
+    font-size: .76rem;
+}
+
+@media (max-width: 800px) {
+    .nav {
+        display: block;
+    }
+
+    .brand {
+        justify-content: center;
+    }
+
+    .nav nav {
+        justify-content: center;
+        margin-top: 12px;
+    }
+}
+
+@media (max-width: 560px) {
+    .brand-logo {
+        width: 120px;
+    }
+
+    .brand-copy {
+        font-size: .85rem;
+    }
+
+    .brand-copy small {
+        font-size: .53rem;
+    }
+
+    .nav nav a {
+        padding: 7px 6px;
+        font-size: .78rem;
+    }
+}
